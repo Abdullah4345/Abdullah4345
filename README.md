@@ -5,7 +5,7 @@
        alt="JINX was here" />
 </div>
 <h4 align="left">
-  I am a computer science student at Elsewedy University of Technology, specializing in Networking and Cybersecurity.
+  I am a computer science student at Elsewedy University, specializing in Networking and Cybersecurity.
   My passion lies in <span style="font-family: 'Cursive';">𝓔𝓥𝓔𝓡𝓨𝓣𝓗𝓘𝓝𝓖 𝓒𝓞𝓜𝓟𝓤𝓣𝓔𝓡</span>.
 </h4>
 
